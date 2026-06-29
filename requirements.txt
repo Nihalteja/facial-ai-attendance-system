@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-multipart
+deepface
+tf-keras
+tensorflow-cpu
+numpy
+opencv-python
+streamlit
+requests

@@ -1,0 +1,24 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Databases
+backend/attendance.db
+
+# Python cache / compiles
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local Streamlit settings (optional to ignore, but usually safe to keep config.toml if it's general)
+# .streamlit/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
